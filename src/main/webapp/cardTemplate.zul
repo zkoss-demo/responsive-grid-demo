@@ -1,0 +1,19 @@
+<zk>
+	<vlayout sclass="card">
+		<span>
+			Product: <label value='${arg.modelData[0]}'/>
+		</span>
+		<span>
+			Unit price: <label value='${arg.modelData[0]}'/>
+		</span>
+		<span>
+			Description: <label value='${arg.modelData[0]}'/>
+		</span>
+		<span>
+			Manufacturer: <label value='${arg.modelData[0]}'/>
+		</span>
+		<span>
+			Availability: <label value='${arg.modelData[0]}'/>
+		</span>
+	</vlayout>
+</zk>

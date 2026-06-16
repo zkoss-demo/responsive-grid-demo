@@ -1,0 +1,22 @@
+<zk>
+	<div>
+		<grid responsive="stacking" apply="org.zkoss.demo.responsive_grid_demo.GridComposer" mold="paging" pageSize="2">
+			<columns>
+				<column label="Product name"></column>
+				<column label="Unit price"></column>
+				<column label="Description"></column>
+				<column label="Manufacturer"></column>
+				<column label="Availability"></column>
+			</columns>
+			<template name="model">
+				<row>
+					<cell> <label value="${each.get(0)}"/></cell>
+					<cell> <label value="${each.get(1)}"/></cell>
+					<cell> <label value="${each.get(2)}"/></cell>
+					<cell> <label value="${each.get(3)}"/></cell>
+					<cell> <label value="${each.get(4)}"/></cell>
+				</row>
+			</template>
+		</grid>
+	</div>
+</zk>

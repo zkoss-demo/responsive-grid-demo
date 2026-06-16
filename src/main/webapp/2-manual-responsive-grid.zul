@@ -1,0 +1,48 @@
+<zk>
+	<style>
+		.card{
+			border: 1px grey solid;
+			padding: 10px 5px;
+			margin: 20px;
+		}
+
+		.monitor{
+			display: block;
+		}
+		.mobile{
+			display: none;
+		}
+		@media (max-width: 600px) {
+			.monitor{
+				display: none;
+			}
+			.mobile{
+				display: block;
+				width: 100%;
+			}
+		}
+	</style>
+	<div sclass="monitor">
+		<grid apply="org.zkoss.demo.responsive_grid_demo.GridComposer">
+			<columns>
+				<column label="Product name"></column>
+				<column label="Unit price"></column>
+				<column label="Description"></column>
+				<column label="Manufacturer"></column>
+				<column label="Availability"></column>
+			</columns>
+			<template name="model">
+				<row>
+					<cell> <label value="${each.get(0)}"/></cell>
+					<cell> <label value="${each.get(1)}"/></cell>
+					<cell> <label value="${each.get(2)}"/></cell>
+					<cell> <label value="${each.get(3)}"/></cell>
+					<cell> <label value="${each.get(4)}"/></cell>
+				</row>
+			</template>
+		</grid>
+	</div>
+	<div sclass="mobile" apply="org.zkoss.demo.responsive_grid_demo.CardComposer">
+		
+	</div>
+</zk>
